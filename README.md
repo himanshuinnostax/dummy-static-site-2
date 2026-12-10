@@ -9,3 +9,5 @@ Open `index.html` in a browser, or run:
 ```
 npx serve .
 ```
+
+Auto rescan test 1: the first PR on this site, to check the Defectly gate on a new repo.
