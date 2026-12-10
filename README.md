@@ -11,3 +11,4 @@ npx serve .
 ```
 
 Auto rescan test 1: the first PR on this site, to check the Defectly gate on a new repo.
+Auto rescan test 1, second commit: a new commit on PR #1, so the Defectly gate gets a synchronize event.
