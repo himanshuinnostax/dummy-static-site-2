@@ -1,0 +1,25 @@
+:root {
+  --bg: #f7f7f8;
+  --fg: #1d1d1f;
+  --accent: #3b6cf6;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  background: var(--bg);
+  color: var(--fg);
+  line-height: 1.6;
+}
+
+header, main, footer {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 1.5rem 1rem;
+}
+
+h1 { color: var(--accent); margin-bottom: 0.25rem; }
+
+footer { color: #666; font-size: 0.9rem; }
